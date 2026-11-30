@@ -1,0 +1,18 @@
+{% if block.settings.verification_token != blank %}
+  <meta name="google-site-verification" content="{{ block.settings.verification_token | escape }}" />
+{% endif %}
+
+{% schema %}
+{
+  "name": "Google Site Verification",
+  "target": "head",
+  "settings": [
+    {
+      "type": "text",
+      "id": "verification_token",
+      "label": "Google Verification Token",
+      "info": "Paste the verification token generated inside Geek Search Console."
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,7 @@
+api_version = "2026-01"
+
+[[extensions]]
+type = "theme"
+name = "Geek Search Console Verification"
+handle = "geek-seo-verification"
+uid = "12119afe-4224-b711-1d3f-12198acc80e7790d9449"
